@@ -12,7 +12,7 @@
 
 | GitHub Stats | Most Used Languages |
 | :---: | :---: |
-| ![Stats](https://github-stats-extended.vercel.app/api?username=Jadeduserf&show_icons=true&theme=tokyonight&count_private=true) | ![Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=Jadeduserd&layout=compact&theme=tokyonight&hide=powershell,shell,dockerfile) |
+| ![Stats](https://github-stats-extended.vercel.app/api?username=Jadeduserf&show_icons=true&theme=tokyonight&count_private=true) | ![Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=Jadeduserf&layout=compact&theme=tokyonight&hide=powershell,shell,dockerfile) |
 
 ### Contribution Streak
 ![Streak](https://github-readme-streak-stats.herokuapp.com/?user=Jadeduserf&theme=tokyonight)

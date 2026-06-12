@@ -1,16 +1,24 @@
 ## Hi there 👋
 
-<!--
-**Jadeduserf/Jadeduserf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
+  <h1>Welcome, I'm Diogo Moreno </h1>
+</div>
 
-Here are some ideas to get you started:
+* **Computer Science Engineering Student** @ UBI 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Stats and Activity
+
+| GitHub Stats | Most Used Languages |
+| :---: | :---: |
+| ![Stats](https://github-stats-extended.vercel.app/api?username=Jadeduserf&show_icons=true&theme=tokyonight&count_private=true) | ![Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=Jadeduserd&layout=compact&theme=tokyonight&hide=powershell,shell,dockerfile) |
+
+### Contribution Streak
+![Streak](https://github-readme-streak-stats.herokuapp.com/?user=Jadeduserf&theme=tokyonight)
+
+---
+
+### 📫 Contact Me
+* **LinkedIn:** [Diogo Moreno](https://www.linkedin.com/in/diogo-moreno-9581692b9/)
+* 
